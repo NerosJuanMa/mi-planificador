@@ -4,7 +4,7 @@
 
 **Una aplicación web interactiva para adolescentes que les ayuda a organizar sus tareas diarias y establecer metas personales.**
 
-![Vista previa de la aplicación](assets/preview.png) *(Opcional: añade una captura de pantalla de tu aplicación en la carpeta `assets`)*
+![Vista previa de la aplicación](assets/preview.png)
 
 ---
 
@@ -45,7 +45,7 @@ La aplicación está construida con **HTML, CSS y JavaScript puro**, y sigue los
 ## 🚀 Instalación y Uso
 1. **Clona el repositorio** o descarga los archivos:
    ```bash
-   git clone https://github.com/tu-usuario/mi-planificador.git
+   git clone https://github.com/NerosJuanMa/mi-planificador.git
 Abre el archivo index.html en tu navegador web favorito (Chrome, Firefox, Edge, etc.).
 
 
